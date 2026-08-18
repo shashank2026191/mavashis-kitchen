@@ -1,0 +1,40 @@
+.order-card {
+  background: var(--cream-soft);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  border-top: 6px solid var(--maroon);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card);
+}
+
+.order-card--accent {
+  border-top-color: var(--turmeric);
+}
+
+.order-card__badge {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--maroon);
+  background: var(--maroon-tint);
+  padding: 0.35em 0.9em;
+  border-radius: 999px;
+  margin-bottom: var(--space-2);
+}
+
+.order-card--accent .order-card__badge {
+  color: #8a5b12;
+  background: var(--turmeric-tint);
+}
+
+.order-card p {
+  margin-bottom: var(--space-3);
+}

@@ -1,0 +1,34 @@
+.menu-page__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  justify-content: center;
+  margin-bottom: var(--space-4);
+}
+
+.menu-page__filter-btn {
+  background: var(--cream-soft);
+  border: 1.5px solid var(--turmeric-tint);
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.6em 1.3em;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-page__filter-btn:hover {
+  border-color: var(--maroon);
+}
+
+.menu-page__filter-btn.is-active {
+  background: var(--maroon);
+  border-color: var(--maroon);
+  color: var(--cream-soft);
+}
+
+.menu-page__empty {
+  text-align: center;
+  margin-top: var(--space-4);
+}

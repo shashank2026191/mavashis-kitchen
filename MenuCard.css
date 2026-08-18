@@ -1,0 +1,82 @@
+.menu-card {
+  background: var(--cream-soft);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.menu-card__image-wrap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.menu-card__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.menu-card:hover .menu-card__image-wrap img {
+  transform: scale(1.05);
+}
+
+.menu-card__body {
+  padding: var(--space-2) var(--space-2) var(--space-3);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.menu-card__badge {
+  align-self: flex-start;
+  background: var(--turmeric-tint);
+  color: #8a5b12;
+  font-weight: 700;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.3em 0.7em;
+  border-radius: 999px;
+  margin-bottom: 0.5em;
+}
+
+.menu-card__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1);
+}
+
+.menu-card__top h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.menu-card__price {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--maroon);
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+.menu-card__body p {
+  font-size: 0.9rem;
+  margin: 0.4em 0 var(--space-2);
+  flex: 1;
+}
+
+.menu-card__cta {
+  align-self: flex-start;
+  padding: 0.6em 1.3em;
+  font-size: 0.88rem;
+}

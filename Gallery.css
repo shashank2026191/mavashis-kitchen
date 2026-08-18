@@ -1,0 +1,117 @@
+.gallery__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  justify-content: center;
+  margin-bottom: var(--space-4);
+}
+
+.gallery__filter-btn {
+  background: var(--cream-soft);
+  border: 1.5px solid var(--turmeric-tint);
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.55em 1.2em;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.gallery__filter-btn:hover {
+  border-color: var(--maroon);
+}
+
+.gallery__filter-btn.is-active {
+  background: var(--maroon);
+  border-color: var(--maroon);
+  color: var(--cream-soft);
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.gallery__thumb {
+  position: relative;
+  border: none;
+  padding: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4 / 3;
+  background: var(--cream-soft);
+}
+
+.gallery__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.gallery__thumb:hover img {
+  transform: scale(1.08);
+}
+
+.gallery__thumb-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.6em 0.8em;
+  background: linear-gradient(to top, rgba(42, 27, 20, 0.75), transparent);
+  color: var(--cream-soft);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.gallery__lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 12, 8, 0.88);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  z-index: 1000;
+  padding: var(--space-3);
+}
+
+.gallery__lightbox img {
+  max-width: min(90vw, 800px);
+  max-height: 75vh;
+  border-radius: var(--radius-md);
+  object-fit: contain;
+}
+
+.gallery__lightbox p {
+  color: var(--cream-soft);
+  font-weight: 600;
+  margin: 0;
+}
+
+.gallery__lightbox-close {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: var(--cream-soft);
+  color: var(--ink);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .gallery__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
